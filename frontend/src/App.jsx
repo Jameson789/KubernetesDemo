@@ -10,6 +10,7 @@ function App() {
     <>
       <h1>Kubernetes Hosting Demo</h1>
       <h3>Making Changes to check rebuilding</h3>
+      <p>More testing!</p>
     </>
   )
 }
