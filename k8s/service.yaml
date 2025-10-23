@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: react-spa
+spec:
+  type: NodePort        # simple local access via minikube service
+  selector:
+    app: react-spa
+  ports:
+    - port: 80          # service port
+      targetPort: 80    # container port

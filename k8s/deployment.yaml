@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: react-spa
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: react-spa
+  template:
+    metadata:
+      labels:
+        app: react-spa
+    spec:
+      containers:
+        - name: web
+          image: react-spa:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
