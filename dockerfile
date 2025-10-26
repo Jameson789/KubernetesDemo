@@ -3,11 +3,11 @@ FROM node:20-alpine AS build
 WORKDIR /app
 
 # copy only dependency files first (from frontend/)
-COPY frontend/package*.json ./
+COPY package*.json ./
 RUN npm ci --no-audit --no-fund
 
 # now copy the rest of the React app
-COPY frontend/ .
+COPY . .
 
 # build (Vite & CRA both use "build" script)
 RUN npm run build
